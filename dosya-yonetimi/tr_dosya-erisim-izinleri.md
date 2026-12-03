@@ -301,4 +301,4 @@ drwxrwxrwt 22 root root 36864 Feb 20 20:26 /tmp
 Şimdi dosya ve dizinler üzerinde bu izinleri nasıl ayarladığımıza bakalım: -**chmod**- 
 
 ----
- [Dosya Yönetimi / Listeleme -ls- ](tr_dosya-yonetimi-listeleme-ls-.md) << Önceki / Sonraki >> [Dosya Yönetimi -Erişim Haklarını Değiştirme- -chmod-](./tr_dosya-yonetimi-izinler-chmod-.md)
+ [Dosya Yönetimi / Listeleme -ls- ](tr_dosya-yonetimi-listeleme-ls-.md) << Önceki / Sonraki >> [Dosya Yönetimi -Erişim Haklarını Değiştirme- -chmod-](./tr_dosya-erisim-izinleri-chmod-.md)
